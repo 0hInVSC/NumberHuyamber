@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NumberHuyamber</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>NumberHuyamber</h1>
+    </header>
+    <main>
+        <div class="main-content">
+            <h3>You have to guess the number, enter your number below, and we'll show you how close you are</h3>
+            <h2>0 - 100</h2>
+            <input type="number" min="0" max="100" placeholder="number" id="putNumber">
+            <!-- <div id="lim-btn">ert</div> -->
+            <div id="correct-wrong">...</div>
+            <button id="submit-btn" onclick="submitNum()">Submit</button>
+            <div id="readyNum">Number is Ready!</div>
+            <button id="start-btn" onclick="generateNum(); readyNumTransition()">Generate</button>
+        </div>
+    </main>
+    <script src="code.js"></script>
+</body>
+</html>

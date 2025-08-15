@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: Montserrat;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#start-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 50px;
+    width: 120px;
+    height: 50px;
+    border: 2px solid black;
+    transition: background 0.3s ease;
+    border-radius: 10px;
+}
+
+#start-btn:active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 50px;
+    width: 120px;
+    height: 50px;
+    border: 2px solid black;
+    transition: background 0.3s ease;
+    border-radius: 10px;
+    transform: scale(1.1);
+}
+
+#start-btn:hover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 700;
+    width: 120px;
+    height: 50px;
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+#submit-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 50px;
+    width: 160px;
+    height: 70px;
+    border: 2px solid black;
+    transition: background 0.3s ease;
+    border-radius: 10px;
+}
+
+#submit-btn:hover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 700;
+    width: 160px;
+    height: 70px;
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+
+}
+
+#putNumber {
+    width: 90px;
+    height: 30px;
+    font-size: 15px;
+}
+
+#correct-wrong {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+#readyNum {
+    opacity: 0;
+    transition: opacity 1s
+}
